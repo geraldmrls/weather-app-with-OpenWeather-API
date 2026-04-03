@@ -1,0 +1,88 @@
+/* main weather card */
+.main-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.city-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.city-name {
+  font-family: "Syne", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.city-country {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 2px;
+  text-align: left;
+}
+
+.weather-icon {
+  width: 56px;
+  height: 56px;
+}
+
+.temp-block {
+  margin-bottom: 1rem;
+}
+
+.temp-main {
+  font-family: "Syne", sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--text);
+}
+
+.temp-unit {
+  font-size: 28px;
+  color: var(--muted);
+}
+
+.condition {
+  font-size: 15px;
+  color: var(--muted);
+  margin-top: 6px;
+  text-transform: capitalize;
+}
+
+/* stats row */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+.stat {
+  background: var(--surface2);
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.stat-label {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 5px;
+}
+
+.stat-value {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--text);
+}

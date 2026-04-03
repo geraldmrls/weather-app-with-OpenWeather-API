@@ -1,0 +1,30 @@
+/* error state */
+.error-card {
+  background: var(--surface);
+  border: 1px solid #3a2020;
+  border-radius: 12px;
+  padding: 1.25rem;
+  text-align: center;
+  color: #e57373;
+  font-size: 14px;
+}
+
+/* loading state */
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+/* empty state */
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--muted);
+}
+
+.empty-state p {
+  font-size: 14px;
+  margin-top: 8px;
+}
