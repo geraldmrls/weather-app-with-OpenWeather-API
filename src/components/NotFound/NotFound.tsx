@@ -1,20 +1,30 @@
+import "./NotFound.css";
 
-import "./NotFound.css"
+import type { Weather } from "../../App";
 
-function NotFound() {
-  return (
-    <>
-      {/* <!-- ERROR STATE (show when city not found) --> */}
+type NotFoundProps = {
+  error: boolean
+  data: Weather | null
+};
+
+function NotFound({data, error }: NotFoundProps) {
+  if (error) {
+    return (
       <div className="error-card">
         City not found. Please try another city name.
       </div>
+    );
+  }
 
-      {/* <!-- EMPTY STATE (show before first search) --> */}
+  if (!data) {
+    return (
       <div className="empty-state">
         <p>Search for a city to see the weather</p>
       </div>
-    </>
-  );
+    );
+  }
+
+  return null
 }
 
-export default NotFound
+export default NotFound;

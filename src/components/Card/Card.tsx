@@ -32,7 +32,7 @@ function Card({data}: CardProps) {
         </div>
 
         <div className="temp-block">
-          <span className="temp-main">{data.main.temp}</span>
+          <span className="temp-main">{Math.round(data.main.temp)}</span>
           <span className="temp-unit">°C</span>
           <div className="condition">{data.weather.map(condition=><span key={condition.id}>{condition.description}</span>)}</div>
         </div>
@@ -48,7 +48,7 @@ function Card({data}: CardProps) {
           </div>
           <div className="stat">
             <div className="stat-label">Feels like</div>
-            <div className="stat-value">{data.main.feels_like}°C</div>
+            <div className="stat-value">{Math.round(data.main.feels_like)}°C</div>
           </div>
         </div>
       </div>

@@ -19,8 +19,6 @@
 
 /* empty state */
 .empty-state {
-  text-align: center;
-  padding: 3rem 1rem;
   color: var(--muted);
 }
 
